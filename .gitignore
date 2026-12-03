@@ -1,0 +1,18 @@
+# Local Netlify files
+.netlify/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Local operating system files
+.DS_Store
+Thumbs.db
+CLAUDE.local.md
